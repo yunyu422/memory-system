@@ -6,7 +6,7 @@
 
 Bring WorkBuddy-style three-layer memory to DeepSeek Harness: **user profile (permanent) → workspace memory (per-project) → auto-learned profile**. Agents forget everything between sessions; this skill lets context truly accumulate across sessions and projects.
 
-📡 **Roadmap**: want memory with automatic cloud sync + end-to-end encryption? See the [Cloud Sync Backend Design](docs/cloud-sync-backend-design.md) (a DSH plugin: M1 Git backend → M2 WebDAV/S3 + encryption → M3 team sharing).
+📡 **Cloud sync (M1 shipped)**: the [dsh-memory-sync](https://github.com/yunyu422/dsh-memory-sync) plugin is available — Git backend + conflict-aware merge + optional E2E encryption, with `memory_sync_pull/push` folded into the session routines. See the [Cloud Sync Backend Design](docs/cloud-sync-backend-design.md) (M2 WebDAV/S3 + encryption → M3 team sharing).
 
 ## The three layers
 

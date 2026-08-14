@@ -6,7 +6,7 @@
 
 把 WorkBuddy 式的三层记忆机制带进 DeepSeek Harness：**用户档案（永久）→ 工作区记忆（项目内）→ 自动学习画像**。Agent 会话结束即忘，记忆系统让跨会话、跨项目的上下文真正沉淀下来。
 
-📡 **路线图**：想把记忆变成"自动云同步 + 端到端加密"？见 [云同步后端设计说明](docs/cloud-sync-backend-design.md)（DSH 插件方案，M1 Git 后端 → M2 WebDAV/S3+加密 → M3 团队共享）。
+📡 **云同步（M1 已实现）**：插件 [dsh-memory-sync](https://github.com/yunyu422/dsh-memory-sync) 已可用——Git 后端 + 冲突合并 + 可选 E2E 加密，`memory_sync_pull/push` 融入会话例程。[设计说明](docs/cloud-sync-backend-design.md)（M2 WebDAV/S3+加密 → M3 团队共享）。
 
 ## 三层结构
 
