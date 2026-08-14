@@ -1,14 +1,6 @@
-# 论坛发布帖（可直接复制）
-
-> 发布前请把 `[你的项目链接]` 替换为真实链接（发布后回填）。
-> 建议发布平台：V2EX（分享创造）、掘金、思否、Hacker News、Reddit r/LocalLLaMA 等。
-> 以下为中文版文案；英文版可让 AI 翻译后发布到 Hacker News / dev.to。
-
----
-
 # 给 DeepSeek Harness 做了一个三层持久记忆技能：会话结束不再失忆
 
-作者：[@yunyu422](https://github.com/yunyu422) · 项目：`memory-system` · [你的项目链接]
+作者：[@yunyu422](https://github.com/yunyu422) · 项目：`memory-system` · [项目仓库](https://github.com/yunyu422/memory-system)  
 
 用过 WorkBuddy 的朋友应该对它那个持久化记忆文件系统印象深刻：三层记忆各有分工——永久用户档案、项目内的工作区记忆、自动学习的云端画像。Agent 的最大痛点就是"每次会话从零开始"，上一轮做过的决策、用户的偏好、项目的约定全部丢失。
 
