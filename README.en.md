@@ -6,6 +6,8 @@
 
 Bring WorkBuddy-style three-layer memory to DeepSeek Harness: **user profile (permanent) → workspace memory (per-project) → auto-learned profile**. Agents forget everything between sessions; this skill lets context truly accumulate across sessions and projects.
 
+📡 **Roadmap**: want memory with automatic cloud sync + end-to-end encryption? See the [Cloud Sync Backend Design](docs/cloud-sync-backend-design.md) (a DSH plugin: M1 Git backend → M2 WebDAV/S3 + encryption → M3 team sharing).
+
 ## The three layers
 
 | Layer | File | Lifetime | Purpose |
