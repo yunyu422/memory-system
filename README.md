@@ -2,6 +2,8 @@
 
 > 作者：[yunyu422](https://github.com/yunyu422) · 适用于 DeepSeek Harness（DSH）及任何支持 `SKILL.md` 技能的 Agent 宿主
 
+**中文** | [English](README.en.md)
+
 把 WorkBuddy 式的三层记忆机制带进 DeepSeek Harness：**用户档案（永久）→ 工作区记忆（项目内）→ 自动学习画像**。Agent 会话结束即忘，记忆系统让跨会话、跨项目的上下文真正沉淀下来。
 
 ## 三层结构
